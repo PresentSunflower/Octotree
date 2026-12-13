@@ -6,7 +6,7 @@ addLayer("o", {
         unlocked: true,
 		points: new Decimal(1),
     }},
-    color: "#27F5CF",
+    color: "#913EE5",
     requires: new Decimal(1), // Can be a function that takes requirement increases into account
     resource: "octopi", // Name of prestige currency
     baseResource: "baby octopi", // Name of resource prestige is based on
@@ -35,7 +35,6 @@ addLayer("o", {
             setBuyableAmount(this.layer, this.id, getBuyableAmount(this.layer, this.id).add(1))
         },
     },
-},  
-   clickables
-    layerShown(){return true}
+}, 	
+	layerShown(){return true}
 })
