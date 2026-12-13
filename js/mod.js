@@ -1,25 +1,26 @@
 let modInfo = {
-	name: "The ??? Tree",
-	author: "nobody",
-	pointsName: "points",
+	name: "Octotree",
+	author: "Present Sunflower",
+	pointsName: "octopi",
 	modFiles: ["layers.js", "tree.js"],
 
 	discordName: "",
 	discordLink: "",
-	initialStartPoints: new Decimal (10), // Used for hard resets and new players
+	initialStartPoints: new Decimal (0), // Used for hard resets and new players
 	offlineLimit: 1,  // In hours
 }
 
 // Set your version in num and name
 let VERSION = {
-	num: "0.0",
-	name: "Literally nothing",
+	num: "0.1.0",
+	name: "Testing, Testing",
 }
 
 let changelog = `<h1>Changelog:</h1><br>
-	<h3>v0.0</h3><br>
-		- Added things.<br>
-		- Added stuff.`
+	<h3>v0.1.0 Testing, Testing</h3><br>
+	First attempt at creating much of anything<br>
+	- Added Seek Octopi
+	- Added gain of baby octopi based off octopi`
 
 let winText = `Congratulations! You have reached the end and beaten this game, but for now...`
 
@@ -39,9 +40,7 @@ function canGenPoints(){
 // Calculate points/sec!
 function getPointGen() {
 	if(!canGenPoints())
-		return new Decimal(0)
-
-	let gain = new Decimal(1)
+		return new Decimal(player.o.points).div(2).floor().pow(1.2)
 	return gain
 }
 
